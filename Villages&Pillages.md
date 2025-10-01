@@ -29,6 +29,5 @@ Explore the spine-chilling Witch Village hidden deep within swamps and mangrove 
 
 <p align="center" style="text-align: center;">
 <img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_4.png" width="49.4%" alt="Dark ritual in the Witch Village" title="Dark ritual in the Witch Village">
-&nbsp;&nbsp;&nbsp;
 <img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_6.png" width="49.4%" alt="House interior in the Witch Village" title="House interior in the Witch Village">
 </p>
