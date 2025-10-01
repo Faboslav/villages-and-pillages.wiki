@@ -13,9 +13,9 @@ The mod will receive updates, with the first one featuring the addition of Witch
 Explore the spine-chilling Witch Village hidden deep within swamps and mangrove biomes. Wander through mossy houses and bubbling cauldrons, navigate treacherous bogs to reveal the village's dark secrets.
 
 <p align="center" style="text-align: center;">
-<img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_1_night.png" width="48.7%" alt="Swamp Witch Village at night" title="Swamp Witch Village at night">
+<img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_1_night.png" width="48.8%" alt="Swamp Witch Village at night" title="Swamp Witch Village at night">
 &nbsp;&nbsp;&nbsp;
-<img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_1_day.png" width="48.7%" alt="Swamp Witch Village at day" title="Swamp Witch Village at day">
+<img src="https://raw.githubusercontent.com/Faboslav/villages-and-pillages/master/.github/assets/images/witch_village/witch_village_1_day.png" width="48.8%" alt="Swamp Witch Village at day" title="Swamp Witch Village at day">
 </p>
 
 <p align="center" style="text-align: center;">
