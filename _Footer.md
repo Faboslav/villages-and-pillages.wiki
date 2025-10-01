@@ -1,0 +1,1 @@
+If you encounter any bug or crash, please [report it to me using issue tracker](https://github.com/Faboslav/villages-and-pillages/issues/new/choose).
